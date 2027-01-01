@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOIZ® — Creative Developer &amp; Digital Artist</title>
+<meta name="description" content="MOIZ is a creative frontend developer and digital artist crafting bold, interactive, unmistakable web experiences with HTML, CSS, JavaScript and Three.js.">
+<meta name="author" content="Moiz">
+<meta name="theme-color" content="#0B0A0C">
+<meta property="og:title" content="MOIZ® — Creative Developer &amp; Digital Artist">
+<meta property="og:description" content="Interfaces with presence, motion and personality. Selected work by Moiz.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%230B0A0C%22/><text x=%2250%22 y=%2273%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2272%22 fill=%22%23FF4A1C%22 text-anchor=%22middle%22>M</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<!-- entrance curtain -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <div class="curtain-in">
+    <span class="curtain-mark">MOIZ<sup>®</sup></span>
+    <span class="curtain-count" id="curtainCount">00</span>
+  </div>
+</div>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="mark" href="#home" aria-label="MOIZ — back to top">MOIZ<sup>®</sup></a>
+    <div class="status"><i></i>OPEN FOR SELECT PROJECTS</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu"><span></span><span></span></button>
+    <nav id="menu" aria-label="Primary">
+      <ul>
+        <li><a href="#work"><b>01</b>Work</a></li>
+        <li><a href="#about"><b>02</b>About</a></li>
+        <li><a href="#craft"><b>03</b>Craft</a></li>
+        <li><a href="#contact"><b>04</b>Contact</a></li>
+      </ul>
+      <div class="menu-foot"><a href="mailto:moizxrabi@gmail.com">moizxrabi@gmail.com ↗</a><span>© 2027 MOIZ</span></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="wrap hero-in">
+      <div class="hero-meta">
+        <span class="eyebrow"><i class="dot"></i>INDEPENDENT CREATIVE DEVELOPER</span>
+        <span class="eyebrow muted">PORTFOLIO / EDITION 2027</span>
+      </div>
+
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="kicker">MOIZ — FRONTEND DEVELOPER &amp; DIGITAL ARTIST</p>
+          <h1>
+            <span class="line l1">MAKE IT</span>
+            <span class="line l2"><em>unmistakable.</em></span>
+          </h1>
+          <p class="lede">I turn ideas into interfaces with <em>presence, motion and personality</em> — hand-built in code, never pulled from a template.</p>
+          <div class="cta">
+            <a class="btn fill" href="#work"><span>Selected Work</span><span class="ar">↘</span></a>
+            <a class="btn line" href="#contact"><span>Start a Project</span><span class="ar">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-aside" aria-hidden="true">
+          <div class="orbit-label"><span>FIG. 01</span><span>LIVING FORM / WEBGL</span></div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="hero-index">
+          <span>01 — WORK</span><span>02 — ABOUT</span><span>03 — CRAFT</span><span>04 — CONTACT</span>
+        </div>
+        <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span>SCROLL</span><i></i></a>
+      </div>
+    </div>
+    <div class="hero-ghost" aria-hidden="true">MOIZ</div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>HANDCRAFTED CODE <b>✳</b> BOLD INTERFACES <b>✳</b> MOTION WITH MEANING <b>✳</b> NO TEMPLATES <b>✳</b> </span>
+      <span>HANDCRAFTED CODE <b>✳</b> BOLD INTERFACES <b>✳</b> MOTION WITH MEANING <b>✳</b> NO TEMPLATES <b>✳</b> </span>
+    </div>
+  </div>
+
+  <!-- ═══ WORK ═══ -->
+  <section class="work panel" id="work">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow"><b>01</b>SELECTED WORK</span>
+        <h2>Proof of <em>taste.</em></h2>
+        <p class="sec-intro">Three live builds. Three different worlds. One obsession with getting the details right.</p>
+      </div>
+
+      <article class="proj rv" data-accent="#8B5CFF">
+        <a class="shot" href="https://achiles566.github.io/Block/" target="_blank" rel="noopener" aria-label="Open Block live project">
+          <div class="shot-inner">
+            <svg class="art" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C1630"/><stop offset="1" stop-color="#0B0A0C"/></linearGradient>
+                <linearGradient id="bA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
+                <linearGradient id="bB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+                <pattern id="grid1" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="rgba(255,255,255,.075)" stroke-width="1"/></pattern>
+              </defs>
+              <rect width="800" height="500" fill="url(#bg1)"/>
+              <rect width="800" height="500" fill="url(#grid1)"/>
+              <circle cx="400" cy="250" r="175" fill="#8B5CFF" opacity=".14"/>
+              <g class="art-float" stroke="rgba(255,255,255,.22)" stroke-width="1.5">
+                <rect x="250" y="300" width="74" height="74" rx="6" fill="url(#bA)"/>
+                <rect x="324" y="300" width="74" height="74" rx="6" fill="url(#bB)"/>
+                <rect x="398" y="300" width="74" height="74" rx="6" fill="#FB7185"/>
+                <rect x="472" y="300" width="74" height="74" rx="6" fill="#FBBF24"/>
+                <rect x="287" y="226" width="74" height="74" rx="6" fill="#34D399"/>
+                <rect x="361" y="226" width="74" height="74" rx="6" fill="#FF4A1C"/>
+                <rect x="435" y="226" width="74" height="74" rx="6" fill="url(#bA)"/>
+                <rect x="324" y="152" width="74" height="74" rx="6" fill="#FBBF24"/>
+                <rect x="398" y="152" width="74" height="74" rx="6" fill="url(#bB)"/>
+              </g>
+              <rect class="art-float art-float-2" x="435" y="104" width="74" height="74" rx="6" fill="#F5F3EE" stroke="#8B5CFF" stroke-width="2"/>
+              <circle cx="112" cy="108" r="26" fill="none" stroke="rgba(255,255,255,.25)"/>
+              <path d="M112 82v52M86 108h52" stroke="rgba(255,255,255,.25)"/>
+            </svg>
+          </div>
+          <span class="shot-tag">BLOCK · LIVE BUILD</span>
+          <span class="shot-go" aria-hidden="true">↗</span>
+        </a>
+        <div class="info">
+          <span class="num">No. 01</span>
+          <h3><a href="https://achiles566.github.io/Block/" target="_blank" rel="noopener">Block</a></h3>
+          <p>A playful browser-based block experience built from the ground up with semantic HTML, expressive CSS and vanilla JavaScript.</p>
+          <div class="labels"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Interaction</span></div>
+          <a class="visit" href="https://achiles566.github.io/Block/" target="_blank" rel="noopener">Open live project <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="proj alt rv" data-accent="#FF5DA2">
+        <div class="info">
+          <span class="num">No. 02</span>
+          <h3><a href="https://achiles566.github.io/CROWN-BLADE-Premium-Barber-Shop/" target="_blank" rel="noopener">Crown &amp; Blade</a></h3>
+          <p>A premium barber shop site with a dark editorial look, service menu, barber profiles, gallery, reviews and a fully responsive layout.</p>
+          <div class="labels"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+          <a class="visit" href="https://achiles566.github.io/CROWN-BLADE-Premium-Barber-Shop/" target="_blank" rel="noopener">Open live project <span>↗</span></a>
+        </div>
+        <a class="shot" href="https://achiles566.github.io/CROWN-BLADE-Premium-Barber-Shop/" target="_blank" rel="noopener" aria-label="Open Crown and Blade live project">
+          <div class="shot-inner">
+            <svg class="art" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24131E"/><stop offset="1" stop-color="#0B0A0C"/></linearGradient>
+                <pattern id="barber" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><rect width="20" height="40" fill="#FF5DA2" opacity=".8"/><rect x="20" width="20" height="40" fill="#F5F3EE" opacity=".85"/></pattern>
+              </defs>
+              <rect width="800" height="500" fill="url(#bg2)"/>
+              <circle cx="400" cy="250" r="185" fill="#FF5DA2" opacity=".1"/>
+              <rect x="152" y="82" width="96" height="336" rx="48" fill="url(#barber)" stroke="#F5F3EE" stroke-width="4"/>
+              <rect x="146" y="70" width="108" height="22" rx="7" fill="#FFC857"/>
+              <rect x="146" y="408" width="108" height="22" rx="7" fill="#FFC857"/>
+              <g transform="translate(60 0)">
+                <g transform="rotate(-16 400 250)"><path d="M394 250 L404 70 L410 250Z" fill="#F5F3EE"/><rect x="398" y="250" width="10" height="62" fill="#FFC857"/><circle cx="403" cy="336" r="28" fill="none" stroke="#FFC857" stroke-width="12"/></g>
+                <g transform="rotate(16 400 250)"><path d="M391 250 L399 70 L407 250Z" fill="#B8B4AA"/><rect x="398" y="250" width="10" height="62" fill="#FF7A3D"/><circle cx="403" cy="336" r="28" fill="none" stroke="#FF7A3D" stroke-width="12"/></g>
+                <circle cx="403" cy="250" r="9" fill="#FF5DA2"/>
+              </g>
+              <path class="art-float" d="M570 250 L590 140 L620 196 L655 122 L690 196 L720 140 L740 250Z" fill="#FFC857"/>
+              <rect x="570" y="250" width="170" height="18" rx="4" fill="#FF7A3D"/>
+              <circle cx="590" cy="138" r="8" fill="#FF5DA2"/><circle cx="655" cy="120" r="8" fill="#22D3EE"/><circle cx="720" cy="138" r="8" fill="#34D399"/>
+            </svg>
+          </div>
+          <span class="shot-tag">CROWN &amp; BLADE · LIVE BUILD</span>
+          <span class="shot-go" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="proj wide rv" data-accent="#FF7A3D">
+        <a class="shot" href="https://achiles566.github.io/EMBER_CAFE/" target="_blank" rel="noopener" aria-label="Open Ember Cafe live project">
+          <div class="shot-inner">
+            <svg class="art" viewBox="0 0 1000 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B160F"/><stop offset="1" stop-color="#0B0A0C"/></linearGradient>
+                <radialGradient id="glow3"><stop offset="0" stop-color="#FF7A3D" stop-opacity=".45"/><stop offset="1" stop-color="#FF7A3D" stop-opacity="0"/></radialGradient>
+              </defs>
+              <rect width="1000" height="440" fill="url(#bg3)"/>
+              <circle cx="500" cy="220" r="220" fill="url(#glow3)"/>
+              <circle cx="500" cy="220" r="165" fill="none" stroke="rgba(255,200,87,.22)" stroke-width="1.5"/>
+              <circle cx="500" cy="220" r="205" fill="none" stroke="rgba(255,200,87,.12)" stroke-width="1.5"/>
+              <path d="M395 190 H605 V270 Q605 360 500 360 Q395 360 395 270Z" fill="#F5F3EE"/>
+              <path d="M395 232 H605" stroke="#FF5DA2" stroke-width="12"/>
+              <path d="M605 210 q64 6 56 56 q-8 42 -62 40" fill="none" stroke="#F5F3EE" stroke-width="16" stroke-linecap="round"/>
+              <ellipse cx="500" cy="190" rx="105" ry="18" fill="#6B3418"/>
+              <ellipse cx="500" cy="370" rx="165" ry="18" fill="#FFC857"/>
+              <g fill="none" stroke-width="7" stroke-linecap="round">
+                <path class="steam steam1" d="M450 165 q-18 -28 0 -56 q18 -28 0 -56" stroke="#FFC857"/>
+                <path class="steam steam2" d="M500 165 q-18 -28 0 -56 q18 -28 0 -56" stroke="#FF5DA2"/>
+                <path class="steam steam3" d="M550 165 q-18 -28 0 -56 q18 -28 0 -56" stroke="#22D3EE"/>
+              </g>
+              <g fill="#6B3418" stroke="#FFC857" stroke-width="2.5">
+                <ellipse cx="235" cy="335" rx="22" ry="13" transform="rotate(-30 235 335)"/>
+                <ellipse cx="775" cy="320" rx="22" ry="13" transform="rotate(25 775 320)"/>
+              </g>
+            </svg>
+          </div>
+          <span class="shot-tag">EMBER CAFÉ · LIVE BUILD</span>
+          <span class="shot-go" aria-hidden="true">↗</span>
+        </a>
+        <div class="info wide-info">
+          <div><span class="num">No. 03</span><h3><a href="https://achiles566.github.io/EMBER_CAFE/" target="_blank" rel="noopener">Ember Café</a></h3></div>
+          <div>
+            <p>A modern café website with a warm, premium responsive layout: menu, gallery, customer reviews, contact area and WhatsApp integration.</p>
+            <div class="labels"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+            <a class="visit" href="https://achiles566.github.io/EMBER_CAFE/" target="_blank" rel="noopener">Open live project <span>↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about panel" id="about">
+    <div class="wrap sec-grid">
+      <div class="side rv">
+        <span class="eyebrow"><b>02</b>ABOUT</span>
+        <span class="side-note">A SHORT MANIFESTO</span>
+      </div>
+      <div class="rv">
+        <h2>A website is not a brochure.<br>It's a <em>room you walk into.</em></h2>
+        <div class="about-cols">
+          <p class="lead">I'm Moiz. I design and build the front end of the web — the part people actually touch, feel and remember.</p>
+          <p>My work sits where visual art meets engineering: sharp typography, deliberate spacing, motion that explains instead of distracts, and code clean enough to still make sense a year later. From the first sketch to the last responsive breakpoint, I care about the details most people never notice — and the ones they never forget.</p>
+        </div>
+        <div class="facts">
+          <div><span>PRACTICE</span><b>Frontend &amp; Creative Dev</b></div>
+          <div><span>FOUNDATION</span><b>HTML · CSS · JavaScript</b></div>
+          <div><span>EXTRA DIMENSION</span><b>Three.js · WebGL · Motion</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CRAFT ═══ -->
+  <section class="craft panel" id="craft">
+    <div class="wrap sec-grid">
+      <div class="side rv">
+        <span class="eyebrow"><b>03</b>CRAFT</span>
+        <span class="side-note">WHAT I BRING TO THE TABLE</span>
+      </div>
+      <div class="rv">
+        <h2>Design instinct.<br><em>Engineer's hands.</em></h2>
+        <div class="rows">
+          <div class="row"><span class="n">01</span><h3>Visual Direction</h3><p>Typography, composition and colour with a point of view — interfaces that look like they belong to someone.</p></div>
+          <div class="row"><span class="n">02</span><h3>Frontend Build</h3><p>Semantic HTML, resilient CSS and clean JavaScript. Fast, accessible, responsive from phone to ultrawide.</p></div>
+          <div class="row"><span class="n">03</span><h3>Motion &amp; 3D</h3><p>Three.js, WebGL shaders and scroll-driven choreography that give a page a pulse without getting in the way.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="eyebrow contact-eyebrow"><b>04</b>LET'S COLLABORATE</span>
+      <h2>Have something<br><em>worth making?</em></h2>
+      <p class="contact-note">Tell me what you're dreaming up. I take on a small number of projects at a time so each one gets real attention.</p>
+      <a class="mail" href="mailto:moizxrabi@gmail.com">moizxrabi@gmail.com <span>↗</span></a>
+      <div class="social">
+        <a href="https://github.com/achiles566" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        <a href="https://www.instagram.com/moiz_developer/?hl=en" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+        <a href="#home">Back to top <span>↑</span></a>
+      </div>
+    </div>
+    <div class="contact-ghost" aria-hidden="true">MOIZ</div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><span class="m">MOIZ®</span> — CREATIVE DEVELOPER · © 2027</span>
+    <span>MADE BY HAND, NOT BY TEMPLATE</span>
+  </div>
+</footer>
+
+<script src="vendor/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
